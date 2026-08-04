@@ -1,0 +1,13 @@
+export const typography = {
+  fontFamily: "Poppins, sans-serif",
+
+  h1: "text-4xl font-bold",
+  h2: "text-3xl font-bold",
+  h3: "text-2xl font-semibold",
+
+  title: "text-xl font-semibold",
+
+  body: "text-base",
+
+  caption: "text-sm",
+};
